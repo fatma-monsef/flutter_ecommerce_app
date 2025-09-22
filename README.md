@@ -1,16 +1,17 @@
-# untitled
+# Flutter E-commerce App
 
-A new Flutter project.
+##  Project Overview
+A simple Flutter e-commerce application showcasing products, offers, and authentication system.
 
-## Getting Started
+## ✨ Features
+- User Sign In & Sign Up
+- Product Listing with GridView
+- Product Carousel Slider
+- Add to Cart functionality
+- Offers section with discounts
 
-This project is a starting point for a Flutter application.
+## Setup Instructions
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/fatma-monsef/flutter_ecommerce_app.git
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
